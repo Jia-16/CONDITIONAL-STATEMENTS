@@ -25,13 +25,13 @@ else:
     print("Dang! you have it good. No need for the windbreaker over the", outfit, ", my friend. You won't fly away this time!")
 
 hasPuddles = input("Are there any puddles? (yes/no)").lower()
-if hasPuddles.lower().startwith(y):
+if hasPuddles.lower().startwith("y"):
     shoes = "boots"
     print("Oh wow! I guess it was pouring down earlier,")
     print("It's best you chuck on those", shoes, " so your socks don't get wet, I know you hate that feeling.")
 else:
     shoes = "sneakers"
-    print("What are you worrying about? Boots? NOT NEEDED! You are puddle-free, so you really don't need those bulky shows. I know you want to 'just in case' but trust me you don't need it")
+    print("What are you worrying about? Boots? NOT NEEDED! You are puddle-free, so you really don't need those bulky shoes. I know you want to 'just in case' but trust me you don't need it")
     print("Just go and put your", shoes, " on and stop fussing!")
 
 print("")
